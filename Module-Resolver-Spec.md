@@ -1,3 +1,5 @@
+Save this file in [`make-importer/src/`](/Agoric/make-importer/tree/master/src/)`resolve.spec.js`
+
 ```js
 import { makeRootedResolver } from '.';
 
