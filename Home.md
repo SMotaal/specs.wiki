@@ -1,6 +1,6 @@
 Welcome to the specs wiki!
 
-For newcomers, please read [the IBIS Specification](IBIS-Spec).
+For newcomers, please refer to [the IBIS Format](IBIS-Format).
 
 # Specs Issues
 
