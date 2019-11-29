@@ -4,4 +4,4 @@ For newcomers, please read [the IBIS Specification](IBIS-Spec).
 
 # Specs Issues
 
-- [Test Task DevX](Test-Task-DevX-Issue)
+- [Test Fixture Design](Test-Fixture-Design-Issue)
