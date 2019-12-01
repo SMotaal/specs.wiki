@@ -1,8 +1,8 @@
-```ibis
+```markdown syntax=ibis indentation=inset
 ? What interface should the user be expected to provide a test fixture?
   :+ An arrow function that is a task with an interleaved sequence of setup and assertions
     + tasks can be repurposed
-    + tasks can be run in parallel/distributed
+    + tasks can be run in [parallel/distributed]
       - cannot have local bindings
     - not declarative
   :+ Fixtures can be named exports from modules
@@ -18,4 +18,8 @@
       + task runners can differentiate the environment to supply to the task
       + convention over configuration
   : .spec.js
+
+---
+
+[parallel/distributed]: #
 ```
