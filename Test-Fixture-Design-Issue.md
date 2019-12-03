@@ -14,7 +14,7 @@
       : the top-level can import side-effecting modules
         - distribution becomes very difficult
         + simpler to understand
-    :~+ exports should be conventional names (test*, bench*, etc)
+    :~+ exports should be conventional names (`test*`, `bench*`, etc)
       + task runners can differentiate the environment to supply to the task
       + convention over configuration
   : .spec.js
